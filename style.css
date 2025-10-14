@@ -1,9 +1,9 @@
-/* --- ABOUT SECTION --- */
+/* ABOUT SECTION */
 .about-section {
-  padding: 80px 20px; /* added 20px side padding for small screens */
+  padding: 80px 20px;
 }
 
-/* --- LEFT IMAGE AREA --- */
+/* LEFT IMAGE */
 .about-image {
   position: relative;
   display: inline-block;
@@ -14,7 +14,6 @@
   height: 420px;
   object-fit: cover;
   border-radius: 50%;
-  position: relative;
   z-index: 2;
   background: #fff;
 }
@@ -40,17 +39,11 @@
   width: 80px;
   height: 80px;
   border-radius: 50%;
-  background: repeating-linear-gradient(
-    45deg,
-    #e63946,
-    #e63946 4px,
-    transparent 4px,
-    transparent 8px
-  );
+  background: repeating-linear-gradient(45deg, #e63946, #e63946 4px, transparent 4px, transparent 8px);
   z-index: 3;
 }
 
-/* --- EXPERIENCE BADGE --- */
+/* EXPERIENCE BADGE */
 .experience-badge {
   position: absolute;
   bottom: 20px;
@@ -58,7 +51,7 @@
   width: 180px;
   height: 180px;
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.7); 
+  background: rgba(0, 0, 0, 0.7);
   border: 5px solid #e63946;
   display: flex;
   flex-direction: column;
@@ -77,12 +70,12 @@
 .experience-badge p {
   margin: 0;
   font-weight: 500;
-  color: #fff; /* white for dark background */
+  color: #fff;
   font-size: 15px;
   text-align: center;
 }
 
-/* --- RIGHT TEXT AREA --- */
+/* RIGHT TEXT AREA */
 .about-text h6 {
   color: #e63946;
   font-weight: 600;
@@ -134,89 +127,29 @@
   background-color: #c92634;
 }
 
-/* --- RESPONSIVE --- */
-
-/* Medium screens */
+/* MEDIUM SCREENS */
 @media (max-width: 992px) {
-  .about-image img {
-    width: 320px;
-    height: 320px;
-  }
-
-  .circle-outline {
-    width: 350px;
-    height: 350px;
-  }
-
-  .experience-badge {
-    width: 140px;
-    height: 140px;
-    bottom: 10px;
-    right: 10px;
-  }
-
-  .about-text h2 {
-    font-size: 2rem;
-  }
+  .about-image img { width: 320px; height: 320px; }
+  .circle-outline { width: 350px; height: 350px; }
+  .experience-badge { width: 140px; height: 140px; bottom: 10px; right: 10px; }
+  .about-text h2 { font-size: 2rem; }
 }
 
-/* Small screens */
+/* SMALL SCREENS */
 @media (max-width: 768px) {
-  .about-section .row {
-    flex-direction: column-reverse; /* stack text above image */
-    align-items: center;
-  }
-
-  .about-image img,
-  .circle-outline {
-    width: 280px;
-    height: 280px;
-  }
-
-  .experience-badge {
-    width: 120px;
-    height: 120px;
-    bottom: 15px;
-    right: 15px;
-  }
-
-  .about-text {
-    text-align: center;
-    margin-bottom: 30px;
-  }
-
-  .about-text h2 {
-    font-size: 1.8rem;
-  }
-
-  .about-text ul li::before {
-    display: inline-block;
-    margin-right: 5px;
-  }
+  .about-section .row { flex-direction: column-reverse; align-items: center; text-align: center; }
+  .about-image img, .circle-outline { width: 280px; height: 280px; }
+  .experience-badge { width: 120px; height: 120px; bottom: 15px; right: 15px; }
+  .about-text h2 { font-size: 1.8rem; }
 }
 
-/* Extra small screens */
+/* EXTRA SMALL SCREENS */
 @media (max-width: 480px) {
-  .about-image img,
-  .circle-outline {
-    width: 220px;
-    height: 220px;
-  }
-
-  .experience-badge {
-    width: 100px;
-    height: 100px;
-    bottom: 10px;
-    right: 10px;
-  }
-
-  .about-text h2 {
-    font-size: 1.5rem;
-  }
-
-  .about-text p {
-    font-size: 14px;
-  }
+  .about-image img, .circle-outline { width: 220px; height: 220px; }
+  .experience-badge { width: 100px; height: 100px; bottom: 10px; right: 10px; }
+  .about-text h2 { font-size: 1.5rem; }
+  .about-text p { font-size: 14px; }
+  .about-text ul li::before { margin-right: 5px; }
 }
 
 
@@ -282,7 +215,7 @@
 
 
 .loan-section {
-  background-color: #fff;
+  background-color: #fff9f9;
 }
 
 .loan-card {
